@@ -4,8 +4,8 @@ requires = ["hatchling", "hatch-vcs"]
 
 [dependency-groups]
 dev = [
-    {include-group = "test"},
-    {include-group = "doc"},
+    { include-group = "test" },
+    { include-group = "doc" },
     "tox",
     "tox-uv",
     "pre-commit"
@@ -20,7 +20,7 @@ doc = [
     "sphinx-copybutton",
     "sphinx_gallery"
 ]
-docs = [{include-group = "doc"}]
+docs = [{ include-group = "doc" }]
 test = [
     "codecov",
     "pytest>=6.0",
@@ -28,10 +28,10 @@ test = [
     "pytest-xdist",
     "pytest-randomly>=4.0.0"
 ]
-tests = [{include-group = "test"}]
+tests = [{ include-group = "test" }]
 
 [project]
-authors = [{name = "PyBIDS Developers", email = "bids-discussion@googlegroups.com"}]
+authors = [{ name = "PyBIDS Developers", email = "bids-discussion@googlegroups.com" }]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Environment :: Console",
@@ -52,8 +52,8 @@ dependencies = [
 ]
 description = "pybids-reports: report generator for BIDS datasets"
 dynamic = ["version"]
-license = {file = "LICENSE"}
-maintainers = [{name = "PyBIDS Developers", email = "bids-discussion@googlegroups.com"}]
+license = { file = "LICENSE" }
+maintainers = [{ name = "PyBIDS Developers", email = "bids-discussion@googlegroups.com" }]
 name = "pybids_reports"
 readme = "README.md"
 requires-python = ">=3.10"
